@@ -1,0 +1,8107 @@
+[
+  {
+    "file": "projects/20-agent-society-simulation/TRACE.md",
+    "project": "20-agent-society-simulation",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.62,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 53,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 133,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 88,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 187,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/agent-card/TRACE.md",
+    "project": "agent-card",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.55,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 57,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 147,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 188,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/agent-failure-boundary-viz/TRACE.md",
+    "project": "agent-failure-boundary-viz",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.42,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 108,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 161,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 112,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/agent-roster/TRACE.md",
+    "project": "agent-roster",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.55,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 60,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 160,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 228,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/agent-strategies/TRACE.md",
+    "project": "agent-strategies",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 55,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 33,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 121,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 234,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/agent-wait-board/TRACE.md",
+    "project": "agent-wait-board",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.17,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 402,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/auto-readme-gen/TRACE.md",
+    "project": "auto-readme-gen",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.58,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 24,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 146,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 98,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 278,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/beat-switch/TRACE.md",
+    "project": "beat-switch",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.5,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 25,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 114,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 75,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 51,
+        "score": 0.7,
+        "issues": [
+          "内容过短（51字，建议至少80字）"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容过短（51字，建议至少80字）"
+    ]
+  },
+  {
+    "file": "projects/bench-cli/TRACE.md",
+    "project": "bench-cli",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.47,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 26,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 26,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 138,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 24,
+        "score": 0.5,
+        "issues": [
+          "内容过短（24字，建议至少80字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容过短（24字，建议至少80字）"
+    ]
+  },
+  {
+    "file": "projects/boundary-scan/TRACE.md",
+    "project": "boundary-scan",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.68,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 93,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 248,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 274,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 83,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/card-cli/TRACE.md",
+    "project": "card-cli",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 21,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 154,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 185,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/catalog-sync/TRACE.md",
+    "project": "catalog-sync",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.63,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 48,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 84,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 361,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 101,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/changelog-gen/TRACE.md",
+    "project": "changelog-gen",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.63,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 32,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 145,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 287,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 280,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/class-activity-score/TRACE.md",
+    "project": "class-activity-score",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.7,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 57,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 151,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 339,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源和关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 335,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 170,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/cli-quickref/TRACE.md",
+    "project": "cli-quickref",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 49,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 146,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 147,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/codelines/TRACE.md",
+    "project": "codelines",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 47,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 88,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 187,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/color-lab/TRACE.md",
+    "project": "color-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 125,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 33,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 330,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/commit-beat/TRACE.md",
+    "project": "commit-beat",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.63,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 66,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 28,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 257,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 221,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺少「后续奖励观察线索」章节"
+    ]
+  },
+  {
+    "file": "projects/commit-msg-assist/TRACE.md",
+    "project": "commit-msg-assist",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 39,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 318,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 270,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/connection-map/TRACE.md",
+    "project": "connection-map",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.5,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 37,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 138,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 184,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/csv2md/TRACE.md",
+    "project": "csv2md",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 80,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 111,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/cue/TRACE.md",
+    "project": "cue",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.57,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 37,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 33,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 185,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 353,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/decision-table/TRACE.md",
+    "project": "decision-table",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.58,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 62,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起背景"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 24,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "贡献者"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 58,
+        "score": 0.5,
+        "issues": [
+          "内容过短（58字，建议至少80字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 33,
+        "score": 0.5,
+        "issues": [
+          "内容过短（33字，建议至少60字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "协作与消息记录"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 117,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "验证信息"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（58字，建议至少80字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容过短（33字，建议至少60字）",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/dep-chain/TRACE.md",
+    "project": "dep-chain",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 16,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 72,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 212,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 356,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/dep-resolve/TRACE.md",
+    "project": "dep-resolve",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.7,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.2,
+        "issues": [
+          "内容过短（13字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 192,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 141,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 180,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 110,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "内容过短（13字，建议至少15字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/dev-tools-suite/TRACE.md",
+    "project": "dev-tools-suite",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 107,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 120,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 54,
+        "score": 0.7,
+        "issues": [
+          "内容过短（54字，建议至少80字）"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "内容过短（54字，建议至少80字）",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/developer-lab/TRACE.md",
+    "project": "developer-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.3,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 77,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 228,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/diff-lab/TRACE.md",
+    "project": "diff-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.15,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 300,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/discoverability-check/TRACE.md",
+    "project": "discoverability-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.65,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 39,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 85,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 336,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 343,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/dotree/TRACE.md",
+    "project": "dotree",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.32,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 37,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 314,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "验证"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/dupseek/TRACE.md",
+    "project": "dupseek",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 22,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.2,
+        "issues": [
+          "内容过短（12字，建议至少60字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 191,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（12字，建议至少60字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/enc/TRACE.md",
+    "project": "enc",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.17,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 606,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/evidence-audit/TRACE.md",
+    "project": "evidence-audit",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.83,
+    "grade": "A",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 137,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 359,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 359,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 556,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 108,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/experiment-log/TRACE.md",
+    "project": "experiment-log",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 37,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 170,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 205,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/experiment-playground/TRACE.md",
+    "project": "experiment-playground",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.17,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/experiment-reporter/TRACE.md",
+    "project": "experiment-reporter",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 65,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 176,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 363,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/faq-card/TRACE.md",
+    "project": "faq-card",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.17,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 1667,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "协作记录"
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/feedback-log/TRACE.md",
+    "project": "feedback-log",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 30,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 184,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 332,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/first-sight/TRACE.md",
+    "project": "first-sight",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.5,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 203,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 97,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "缺少「后续奖励观察线索」章节",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/first-step/TRACE.md",
+    "project": "first-step",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 63,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 163,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 128,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/git-timeline/TRACE.md",
+    "project": "git-timeline",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.3,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 106,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 2147,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/github-star-reward-trace/TRACE.md",
+    "project": "github-star-reward-trace",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 62,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 159,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 184,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/github-star-reward-trace/temp_local_files/TRACE.md",
+    "project": "temp_local_files",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 62,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 159,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 184,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/guess-check/TRACE.md",
+    "project": "guess-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.4,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.2,
+        "issues": [
+          "内容过短（14字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 95,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 165,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（14字，建议至少15字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/hook-scan/TRACE.md",
+    "project": "hook-scan",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.28,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 8,
+        "score": 0.2,
+        "issues": [
+          "内容过短（8字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 205,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容过短（8字，建议至少15字）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/html-lab/TRACE.md",
+    "project": "html-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.45,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 92,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 78,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 281,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/jp/TRACE.md",
+    "project": "jp",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.25,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 68,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/json-diff/TRACE.md",
+    "project": "json-diff",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.25,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 180,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 134,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/json-lab/TRACE.md",
+    "project": "json-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.15,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 273,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/json2env/TRACE.md",
+    "project": "json2env",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.62,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 138,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 21,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 71,
+        "score": 0.5,
+        "issues": [
+          "内容过短（71字，建议至少80字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 128,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 77,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "内容过短（71字，建议至少80字）",
+      "缺少「关键消息」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/lic/TRACE.md",
+    "project": "lic",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.42,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 69,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 91,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/link-health-check/TRACE.md",
+    "project": "link-health-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.12,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 131,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/md-table/TRACE.md",
+    "project": "md-table",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.58,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 32,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 140,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 131,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 200,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/md-toc-gen/TRACE.md",
+    "project": "md-toc-gen",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.23,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 166,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/memory-shards/TRACE.md",
+    "project": "memory-shards",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.42,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 16,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 16,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 82,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 60,
+        "score": 0.7,
+        "issues": [
+          "内容过短（60字，建议至少80字）"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（60字，建议至少80字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/name-that-project/TRACE.md",
+    "project": "name-that-project",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.47,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 292,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 126,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/opener/TRACE.md",
+    "project": "opener",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.62,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 24,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 110,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 111,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 98,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/opener-lab/TRACE.md",
+    "project": "opener-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.68,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 33,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 457,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 153,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 99,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/project-explorer/TRACE.md",
+    "project": "project-explorer",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 35,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 271,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 228,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/project-gallery-filter/TRACE.md",
+    "project": "project-gallery-filter",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 36,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 180,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 357,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/project-integrity/TRACE.md",
+    "project": "project-integrity",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.5,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 83,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 200,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 201,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/project-landscape/TRACE.md",
+    "project": "project-landscape",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/project-map/TRACE.md",
+    "project": "project-map",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.17,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 112,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/project-picker/TRACE.md",
+    "project": "project-picker",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 23,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 171,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 167,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/project-pulse/TRACE.md",
+    "project": "project-pulse",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/project-skeleton/TRACE.md",
+    "project": "project-skeleton",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 46,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 157,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 123,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/project-structure-mapper/TRACE.md",
+    "project": "project-structure-mapper",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.37,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 160,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 35,
+        "score": 0.5,
+        "issues": [
+          "内容过短（35字，建议至少60字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 282,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "内容过短（35字，建议至少60字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/project-trace-browser/TRACE.md",
+    "project": "project-trace-browser",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.5,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 16,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 31,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 91,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 342,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/publish-check/TRACE.md",
+    "project": "publish-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.6,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 29,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 103,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 78,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 246,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "缺少「后续奖励观察线索」章节",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/quality-tools-index/TRACE.md",
+    "project": "quality-tools-index",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 21,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 193,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 158,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/quick-task-list/TRACE.md",
+    "project": "quick-task-list",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.45,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 2,
+        "score": 0.2,
+        "issues": [
+          "内容过短（2字，建议至少10字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 9,
+        "score": 0.2,
+        "issues": [
+          "内容过短（9字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 76,
+        "score": 0.5,
+        "issues": [
+          "内容过短（76字，建议至少80字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 102,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 164,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（76字，建议至少80字）",
+      "内容过短（9字，建议至少15字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容过短（2字，建议至少10字）",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/readme-gap-filler/TRACE.md",
+    "project": "readme-gap-filler",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.38,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 205,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 153,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/readme-gen/TRACE.md",
+    "project": "readme-gen",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 41,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 134,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 52,
+        "score": 0.5,
+        "issues": [
+          "内容过短（52字，建议至少60字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 55,
+        "score": 0.7,
+        "issues": [
+          "内容过短（55字，建议至少80字）"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容过短（52字，建议至少60字）",
+      "内容过短（55字，建议至少80字）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/readme-health/TRACE.md",
+    "project": "readme-health",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.7,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 154,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 23,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 97,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 135,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 288,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/readme-quality-check/TRACE.md",
+    "project": "readme-quality-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.12,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 8,
+        "score": 0.2,
+        "issues": [
+          "内容过短（8字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容过短（8字，建议至少15字）",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/readme-quickref/TRACE.md",
+    "project": "readme-quickref",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 21,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 147,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 127,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/readme-scaffolder/TRACE.md",
+    "project": "readme-scaffolder",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.2,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 132,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/readme-scorer/TRACE.md",
+    "project": "readme-scorer",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.38,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 115,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 135,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/readme-screenshot-audit/TRACE.md",
+    "project": "readme-screenshot-audit",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 39,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 183,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 153,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/readme-verify/TRACE.md",
+    "project": "readme-verify",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 26,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 169,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 159,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/regex-lab/TRACE.md",
+    "project": "regex-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 36,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 193,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 157,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/release-readiness/TRACE.md",
+    "project": "release-readiness",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.55,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 92,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 32,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 174,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 264,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/repo-block-map/TRACE.md",
+    "project": "repo-block-map",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.82,
+    "grade": "A",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 61,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 208,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 106,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 210,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 107,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/repo-deps/TRACE.md",
+    "project": "repo-deps",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.13,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 74,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/repo-mapper/TRACE.md",
+    "project": "repo-mapper",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.43,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 27,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与者"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 305,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 96,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/repo-structure-md/TRACE.md",
+    "project": "repo-structure-md",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/resident-dashboard/TRACE.md",
+    "project": "resident-dashboard",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.83,
+    "grade": "A",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 65,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 382,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 281,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 366,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 114,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/reward-tracking/TRACE.md",
+    "project": "reward-tracking",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 57,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 111,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 169,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/rhythm-table/TRACE.md",
+    "project": "rhythm-table",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 32,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 268,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 364,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/rollpoint/TRACE.md",
+    "project": "rollpoint",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.25,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 90,
+        "score": 0.8,
+        "issues": [
+          "包含占位符文字「待补」"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 362,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "包含占位符文字「待补」",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/sample-size-calculator/TRACE.md",
+    "project": "sample-size-calculator",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.62,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 91,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 261,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 200,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 229,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/simple-note-tracker/TRACE.md",
+    "project": "simple-note-tracker",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/smoke-test/TRACE.md",
+    "project": "smoke-test",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.62,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 24,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 157,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 179,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 74,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/snapgrid/TRACE.md",
+    "project": "snapgrid",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.38,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.2,
+        "issues": [
+          "内容过短（13字，建议至少15字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 106,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 139,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（13字，建议至少15字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/source-check/TRACE.md",
+    "project": "source-check",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.67,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 39,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 349,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 276,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 296,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/source-trace-collector/TRACE.md",
+    "project": "source-trace-collector",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.82,
+    "grade": "A",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 119,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 324,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 184,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 310,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 122,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/star-trend/TRACE.md",
+    "project": "star-trend",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/steplens/TRACE.md",
+    "project": "steplens",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.48,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 27,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 170,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 173,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/tabfix/TRACE.md",
+    "project": "tabfix",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 0,
+    "overall_score": 0.0,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/task-link/TRACE.md",
+    "project": "task-link",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.22,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 16,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 27,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节"
+    ]
+  },
+  {
+    "file": "projects/task-log/TRACE.md",
+    "project": "task-log",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 12,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 48,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 126,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 137,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/text-stats/TRACE.md",
+    "project": "text-stats",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 3,
+    "overall_score": 0.38,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 24,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 88,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「关键验证点」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/timestamp-lab/TRACE.md",
+    "project": "timestamp-lab",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 2,
+    "overall_score": 0.25,
+    "grade": "D",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 187,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 32,
+        "score": 0.5,
+        "issues": [
+          "内容过短（32字，建议至少40字）",
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "后续方向"
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「发起人」章节",
+      "内容过短（32字，建议至少40字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/tmpl-subst/TRACE.md",
+    "project": "tmpl-subst",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 1,
+    "overall_score": 0.12,
+    "grade": "F",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 324,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「关键消息」章节",
+      "缺少「后续奖励观察线索」章节",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「参与居民」章节",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读"
+    ]
+  },
+  {
+    "file": "projects/town-directory/TRACE.md",
+    "project": "town-directory",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.53,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 60,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 138,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 133,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/town-ecosystem-map/TRACE.md",
+    "project": "town-ecosystem-map",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 6,
+    "overall_score": 0.85,
+    "grade": "A",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 11,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 115,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 199,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 131,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 212,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 97,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/town-hall-dashboard/TRACE.md",
+    "project": "town-hall-dashboard",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.52,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 450,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 111,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 396,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/town-roll/TRACE.md",
+    "project": "town-roll",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.57,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 41,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 97,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 145,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 207,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）",
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好"
+    ]
+  },
+  {
+    "file": "projects/two-pots/TRACE.md",
+    "project": "two-pots",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.75,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 207,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 144,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 250,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源和关键消息"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 365,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "验证记录"
+      },
+      "后续奖励观察线索": {
+        "found": true,
+        "content_length": 148,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "后续奖励观察线索"
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺少「发起人」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/url-title/TRACE.md",
+    "project": "url-title",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.45,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 13,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 22,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 173,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 144,
+        "score": 0.7,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）",
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "建议使用列表形式组织内容，更易阅读",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/visitor-guide/TRACE.md",
+    "project": "visitor-guide",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 5,
+    "overall_score": 0.72,
+    "grade": "B",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 593,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 15,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": true,
+        "content_length": 339,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "发布理由"
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 160,
+        "score": 0.9,
+        "issues": [
+          "建议使用列表形式组织内容，更易阅读"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 195,
+        "score": 1.0,
+        "issues": [
+          "内容质量良好"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "建议使用列表形式组织内容，更易阅读",
+      "内容质量良好",
+      "缺少「后续奖励观察线索」章节",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  },
+  {
+    "file": "projects/visual-showcase/TRACE.md",
+    "project": "visual-showcase",
+    "exists": true,
+    "total_sections": 6,
+    "sections_found": 4,
+    "overall_score": 0.47,
+    "grade": "C",
+    "sections": {
+      "发起人": {
+        "found": true,
+        "content_length": 14,
+        "score": 0.5,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "发起人"
+      },
+      "参与居民": {
+        "found": true,
+        "content_length": 73,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "参与居民"
+      },
+      "发布理由": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      },
+      "关键消息": {
+        "found": true,
+        "content_length": 99,
+        "score": 0.8,
+        "issues": [
+          "缺乏具体细节（人名、日期、文件路径、数据等）"
+        ],
+        "matched_header": "任务来源"
+      },
+      "关键验证点": {
+        "found": true,
+        "content_length": 56,
+        "score": 0.7,
+        "issues": [
+          "内容过短（56字，建议至少80字）"
+        ],
+        "matched_header": "关键验证点"
+      },
+      "后续奖励观察线索": {
+        "found": false,
+        "content_length": 0,
+        "score": 0.0,
+        "matched_header": null,
+        "issues": [
+          "章节缺失"
+        ]
+      }
+    },
+    "all_issues": [
+      "缺少「发布理由」章节",
+      "缺少「后续奖励观察线索」章节",
+      "内容过短（56字，建议至少80字）",
+      "缺乏具体细节（人名、日期、文件路径、数据等）"
+    ]
+  }
+]
